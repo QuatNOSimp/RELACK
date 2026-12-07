@@ -1439,7 +1439,7 @@ const codeSongs = [
     codesngs: "14710",
   },
   {
-    title: "Unrequited love",
+    title: "Unrequited Love",
     artist: "Ngũng Truyến Dĩ ft. Godthic",
     videoId: "Be82rDqIMFk",
     imageUrl:
@@ -1455,6 +1455,60 @@ const codeSongs = [
       "https://i.pinimg.com/736x/ba/6e/86/ba6e86aa6ef777702c1e213377229cb9.jpg",
     duration: "03:16",
     codesngs: "14910",
+  },
+  {
+    title: "Khó Quên",
+    artist: "Rookie ft. Fishy",
+    videoId: "uiHF5CqQO6U",
+    imageUrl:
+      "https://i.pinimg.com/736x/7b/33/fa/7b33fa11288f6d46aa192033b19b65e2.jpg",
+    duration: "02:44",
+    codesngs: "15010",
+  },
+  {
+    title: "Người Việt Người Tây",
+    artist: "Rookie ft. Fishy",
+    videoId: "E70hBSxbWY8",
+    imageUrl:
+      "https://i.pinimg.com/1200x/3c/78/0c/3c780c6a97326ee102d250345a959c4c.jpg",
+    duration: "02:18",
+    codesngs: "15110",
+  },
+  {
+    title: "Mưa Thành Phố",
+    artist: "Rookie",
+    videoId: "XFaf9OgQnyo",
+    imageUrl:
+      "https://i.pinimg.com/736x/22/7e/4f/227e4fe7df67ea1d6e932eb7d57558f0.jpg",
+    duration: "01:52",
+    codesngs: "15210",
+  },
+  {
+    title: "Beijing",
+    artist: "Rookie",
+    videoId: "Pk4mQAFAjXU",
+    imageUrl:
+      "https://i.pinimg.com/736x/c0/65/6f/c0656fa04d7f0830856481c34f348d95.jpg",
+    duration: "02:38",
+    codesngs: "15310",
+  },
+  {
+    title: "Xinh Nhat",
+    artist: "Saabirose ft. Yung Ni99",
+    videoId: "edzqj4Ro2Bk",
+    imageUrl:
+      "https://i.pinimg.com/736x/16/5d/aa/165daa801eadfd5cb6d51097f15acc82.jpg",
+    duration: "03:21",
+    codesngs: "15410",
+  },
+  {
+    title: "Ngày Tắt Nắng",
+    artist: "KD ft. Ryal",
+    videoId: "3vJi2ZrvbQ0",
+    imageUrl:
+      "https://i.pinimg.com/736x/37/76/16/3776167bb229d85fd097c1b0cbfab5a1.jpg",
+    duration: "03:34",
+    codesngs: "15510",
   },
 ];
 
